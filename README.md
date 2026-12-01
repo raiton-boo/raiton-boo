@@ -43,9 +43,9 @@
 
 <!--START_SECTION:activity-->
 
-1. 🔒 Closed issue [#166](https://github.com/raiton-boo/media-seiri/issues/166) in [raiton-boo/media-seiri](https://github.com/raiton-boo/media-seiri)
-2. 🎉 Merged PR [#167](https://github.com/raiton-boo/media-seiri/pull/167) in [raiton-boo/media-seiri](https://github.com/raiton-boo/media-seiri)
-3. ℹ️ Assigned PR [#167](https://github.com/raiton-boo/media-seiri/pull/167) in [raiton-boo/media-seiri](https://github.com/raiton-boo/media-seiri)
+1. 🎉 Merged PR [#168](https://github.com/raiton-boo/media-seiri/pull/168) in [raiton-boo/media-seiri](https://github.com/raiton-boo/media-seiri)
+2. ℹ️ Assigned PR [#168](https://github.com/raiton-boo/media-seiri/pull/168) in [raiton-boo/media-seiri](https://github.com/raiton-boo/media-seiri)
+3. 💪 Opened PR [#168](https://github.com/raiton-boo/media-seiri/pull/168) in [raiton-boo/media-seiri](https://github.com/raiton-boo/media-seiri)
 4. 💪 Opened PR [#167](https://github.com/raiton-boo/media-seiri/pull/167) in [raiton-boo/media-seiri](https://github.com/raiton-boo/media-seiri)
 5. ❗ Opened issue [#166](https://github.com/raiton-boo/media-seiri/issues/166) in [raiton-boo/media-seiri](https://github.com/raiton-boo/media-seiri)
 6. 🎉 Merged PR [#165](https://github.com/raiton-boo/media-seiri/pull/165) in [raiton-boo/media-seiri](https://github.com/raiton-boo/media-seiri)
